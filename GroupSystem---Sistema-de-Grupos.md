@@ -10,7 +10,6 @@ exports["BreadStore-GroupSystem"]:giveGroupMoney(NomeGrupo, Valor) -- Deposita D
 
 ***
 ### Function **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
-
 Exemplo:
 ```lua
 local Result, Cargo = exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, "PRF")
