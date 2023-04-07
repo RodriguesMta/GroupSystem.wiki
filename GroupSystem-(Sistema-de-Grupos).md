@@ -2,8 +2,8 @@
 
 # Exports
 
-- [isPlayerInGroup](#function-isplayeringroup-player-nomegrupo)
-- [isGroup](#function-isgroup-nomegrupo)
+- [isPlayerInGroup]
+- [isGroup]
 
 ```lua
 exports["BreadStore-GroupSystem"]:getGroup(NomeGrupo) -- Verifica se o grupo existe
