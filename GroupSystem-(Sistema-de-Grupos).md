@@ -9,7 +9,7 @@ exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica
 ```
 
 ***
-## `Function` **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
+## `Function` **isPlayerInGroup** (Player, NomeGrupo)
 #### Exemplo:
 ```lua
 local Result, Cargo = exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, "PRF")
@@ -21,5 +21,13 @@ end
 ```
 
 ***
-## `Function` **isGroup** (ElementoPlayer, NomeGrupo)
+## `Function` **isGroup** (NomeGrupo)
 #### Exemplo:
+```lua
+local IsGroup = exports["BreadStore-GroupSystem"]:IsGroup(Player, "PRF")
+if (IsGroup) then
+  iprint("O grupo Existe")
+else
+  iprint("O grupo não existe")
+end
+```
