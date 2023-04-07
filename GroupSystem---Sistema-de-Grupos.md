@@ -9,7 +9,7 @@ exports["BreadStore-GroupSystem"]:giveGroupMoney(NomeGrupo, Valor) -- Deposita D
 ```
 
 ***
-### **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
+### Function **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
 
 Exemplo:
 ```lua
