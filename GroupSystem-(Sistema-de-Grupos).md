@@ -12,8 +12,8 @@ exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica
 ```
 
 ***
-## **isPlayerInGroup**
-Essa função verifica se o "Player" pertence ao grupo determinado pelo nome "NomeGrupo", Retornando com {true} ou {false} 
+## isPlayerInGroup
+Essa função verifica se o "Player" pertence ao grupo determinado pelo nome "NomeGrupo", Retornando com {true} ou {false} e o cargo do jogador
 ```lua
 exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo)
 ```
@@ -29,7 +29,10 @@ end
 ```
 
 ***
-## `Function` **getGroup** (NomeGrupo)
+## getGroup
+```lua
+exports["BreadStore-GroupSystem"]:getGroup(NomeGrupo)
+```
 Exemplo:
 ```lua
 "[server-side]"
