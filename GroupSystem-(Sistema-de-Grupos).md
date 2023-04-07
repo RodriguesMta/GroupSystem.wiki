@@ -10,8 +10,13 @@ exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica
 
 ***
 ## `Function` **isPlayerInGroup** (Player, NomeGrupo)
+```
+Como Funciona: Verifica se o "Player" pertence ao grupo determinado pelo nome "NomeGrupo"  
+```
 #### Exemplo:
 ```lua
+"[server-side]"
+
 local Result, Cargo = exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, "PRF")
 if (Result == true ) then
   iprint("Jogador no grupo com cargo: "..Cargo)
