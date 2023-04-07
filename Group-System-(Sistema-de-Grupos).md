@@ -1,6 +1,10 @@
 
-#Exports
+# Exports
 
+```lua
+exports["BreadStore-GroupSystem"]:isPlayerInGroup(element *Player*, element `NomeGrupo`) -- Verifica se o jogador está em um determinado grupo
+exports["BreadStore-GroupSystem"]:isPlayerInGroup(element `NomeGrupo`) -- Verifica saldo do cofre de um determinado grupo
+```
 
 ***
 ### _function_ **playerInGroup** (_element _`Player`, _element _`GroupName`)
