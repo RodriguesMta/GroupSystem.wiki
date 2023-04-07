@@ -1,5 +1,8 @@
 # Exports
 
+[isPlayerInGroup](#isplayeringroup)
+[getGroup](#getGroup)
+
 ```lua
 exports["BreadStore-GroupSystem"]:getGroup(NomeGrupo) -- Verifica se o grupo existe
 exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica se o jogador está no grupo
