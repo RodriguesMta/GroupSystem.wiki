@@ -3,14 +3,14 @@
 ```lua
 exports["BreadStore-GroupSystem"]:isGroup(NomeGrupo) -- Verifica se o grupo existe
 exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica se o jogador está no grupo
-exports["BreadStore-GroupSystem"]:getGroupMoney(NomeGrupo) -- Verifica saldo do cofre
-exports["BreadStore-GroupSystem"]:takeGroupMoney(NomeGrupo, Valor) -- Retira Dinheiro do cofre
-exports["BreadStore-GroupSystem"]:giveGroupMoney(NomeGrupo, Valor) -- Deposita Dinheiro no cofre
+(Em Breve) exports["BreadStore-GroupSystem"]:getGroupMoney(NomeGrupo) -- Verifica saldo do cofre
+(Em Breve) exports["BreadStore-GroupSystem"]:takeGroupMoney(NomeGrupo, Valor) -- Retira Dinheiro do cofre
+(Em Breve) exports["BreadStore-GroupSystem"]:giveGroupMoney(NomeGrupo, Valor) -- Deposita Dinheiro no cofre
 ```
 
 ***
-### Function **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
-Exemplo:
+## `Function` **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
+#### Exemplo:
 ```lua
 local Result, Cargo = exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, "PRF")
 if (Result == true ) then
@@ -19,3 +19,7 @@ else
   iprint("O jogador não faz parte do grupo: ".."PRF")
 end
 ```
+
+***
+## `Function` **isGroup** (ElementoPlayer, NomeGrupo)
+#### Exemplo:
