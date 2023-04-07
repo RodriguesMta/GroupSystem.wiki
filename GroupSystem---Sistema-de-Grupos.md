@@ -1,17 +1,22 @@
 # Exports
 
 ```lua
-exports["BreadStore-GroupSystem"]:isPlayerInGroup(element *Player*, element `NomeGrupo`) -- Verifica se o jogador está em um determinado grupo
-exports["BreadStore-GroupSystem"]:isPlayerInGroup(element `NomeGrupo`) -- Verifica saldo do cofre de um determinado grupo
+exports["BreadStore-GroupSystem"]:isGroup(NomeGrupo) -- Verifica se o grupo existe
+exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica se o jogador está no grupo
+exports["BreadStore-GroupSystem"]:getGroupMoney(NomeGrupo) -- Verifica saldo do cofre
+exports["BreadStore-GroupSystem"]:takeGroupMoney(NomeGrupo, Valor) -- Retira Dinheiro do cofre
+exports["BreadStore-GroupSystem"]:giveGroupMoney(NomeGrupo, Valor) -- Deposita Dinheiro no cofre
 ```
 
 ***
-### _function_ **playerInGroup** (_element _`Player`, _element _`GroupName`)
+### **isPlayerInGroup** (ElementoPlayer, NomeGrupo)
 
 Exemplo:
-local Result, Cargo = playerInGroup(Player, "PRF")
+```lua
+local Result, Cargo = exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, "PRF")
 if (Result == true ) then
-  iprint(O jogador está no grupo)
+  iprint("Jogador no grupo com cargo: "..Cargo)
 else
-  iprint(O jogador não está no grupo)
+  iprint("O jogador não faz parte do grupo: ".."PRF")
 end
+```
