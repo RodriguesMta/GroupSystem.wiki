@@ -13,7 +13,7 @@ exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo) -- Verifica
 
 ***
 ## isPlayerInGroup
-Essa função verifica se o "Player" pertence ao grupo determinado pelo nome "NomeGrupo", Retornando com {true} ou {false} e o cargo do jogador
+Essa função verifica se o "Player" pertence ao grupo determinado pelo nome "NomeGrupo", Retornando com {true} ou {false} e o cargo do jogador. Podendo assim substituir as acl's do seu servidor.
 ```lua
 exports["BreadStore-GroupSystem"]:isPlayerInGroup(Player, NomeGrupo)
 ```
